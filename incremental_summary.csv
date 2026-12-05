@@ -1,0 +1,3 @@
+alpha,target_reached_runs,maximum_epoch_runs,diverged_runs,mean_epochs,standard_deviation,minimum,maximum,median,interquartile_range
+0.01,20,0,0,903.25,16.641340406539246,877,941,903.0,16.5
+0.05,6,14,0,5645.166666666667,3378.910381567802,1723,9274,6083.0,5816.5
